@@ -4,3 +4,7 @@ Welcome to the GameDart wiki!
 
 GameDart is a service that recommends the user new games to play based on genre. It also has a game log feature for each user to store games recommended by the app if they so choose to. Users will also be able to leave reviews for games.
 
+
+
+
+
